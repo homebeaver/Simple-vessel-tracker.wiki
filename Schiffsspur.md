@@ -1,3 +1,3 @@
 ## Schiffsspur
 
-Besteht aus den Positionsnachrichten, die ein Schiff sendet.
+Besteht aus AIS Nachrichten (mit Positionsdaten), die ein Schiff sendet.
