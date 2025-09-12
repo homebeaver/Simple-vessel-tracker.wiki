@@ -37,5 +37,52 @@ GPX
 
 ## N
 
+## O
+
+OSSRH
+: Open Source Software Repository Hosting, zentrales öffentliches Repository für Artefakte: [[Central-OSSRH]]
+
+## P
+
+## Q
+
+## R
+
+Renderer
+: die Darstellung von mehr oder weniger komplexen Objekten auf der Benutzeroberfäche im gewählten Look&Feel
+
+## S
+
+SAM
+: [Single Abstract Method interface](https://www.torsten-horn.de/techdocs/java-lambdas.htm#SAM), Beispiel `StringValue`
+
+SVG
+: [Scalable Vector Graphics](https://de.wikipedia.org/wiki/Scalable_Vector_Graphics), XML-Beschreibung von Vektorgrafiken
+
+SwingSet3
+: github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[SwingSet3-demos|de-Demos]] 
+
+SwingX
+: package `org.jdesktop.swingx` [[SwingX]]
+
+Synth
+: Seit Java 1.5 gibt es das Synth-Look-and-Feel, dessen Erscheinungsbild in einer XML-Datei beschrieben wird, s. [[Nimbus]]
+
+## T
+
+## U
+
+UI
+: User Interface, [Benutzerschnittstelle, allgemein](https://de.wikipedia.org/wiki/Benutzerschnittstelle), siehe auch GUI, L&F (Look&Feel)
+
+## V
+
+## W
+
+## X
+
+## Y
+
+## Z
 
 
