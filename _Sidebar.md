@@ -19,6 +19,8 @@ EDT
 ## F
 
 ## G
+[GMDSS](https://de.wikipedia.org/wiki/GMDSS)
+: Global Maritime Distress and Safety System
 
 GPX
 : [GPS Exchange Format](https://de.wikipedia.org/wiki/GPS_Exchange_Format) - ein XML-Datenformat mit Geo-Ortspunkten, -Routen und -Tracks
