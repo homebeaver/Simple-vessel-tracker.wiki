@@ -38,6 +38,8 @@ GPX
 
 ## M
 
+MMSI : [Maritime Mobile Service Identity](https://de.wikipedia.org/wiki/Maritime_Mobile_Service_Identity), siehe [[Schiffskennung]]
+
 ## N
 
 ## O
