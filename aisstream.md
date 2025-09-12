@@ -8,7 +8,7 @@ _aistream.io is a websocket api that allows a user to stream maritime data such 
 Andere bekannte Anbieter sind [MarineTraffic](https://de.wikipedia.org/wiki/MarineTraffic) und [Vesseltracker](https://de.wikipedia.org/wiki/Vesseltracker) sowie VesselFinder.
 
 ### AIS Nachrichten
-Im AIS Funksystem sind die Nachrichten durch die ITU standardisiert.
+Im AIS Funksystem sind die Nachrichten durch die ITU standardisiert. Die Dokumente kann man unter https://www.e-navigation.nl/content/itu-documents einsehen.
 
 ### aisstream Nachrichten
 aistream bereitet die AIS Nachrichten auf und liefert sie im JSON-Format. Jede aisstream Nachricht besteht aus drei Teilen
