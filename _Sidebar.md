@@ -27,6 +27,9 @@ GPX
 
 ## I
 
+[IMO](https://de.wikipedia.org/wiki/Internationale_Seeschifffahrts-Organisation)
+: International Maritime Organization, siehe [[Schiffskennung]]
+
 ## J
 
 ## K
