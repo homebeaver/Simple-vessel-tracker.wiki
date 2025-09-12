@@ -35,6 +35,9 @@ GPX
 [IMO](https://de.wikipedia.org/wiki/Internationale_Seeschifffahrts-Organisation)
 : International Maritime Organization, siehe [[Schiffskennung]]
 
+[ITU](https://de.wikipedia.org/wiki/Internationale_Fernmeldeunion)
+: International Telecommunication Union
+
 ## J
 
 JSON
