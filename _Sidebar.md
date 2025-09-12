@@ -5,6 +5,9 @@
 [AIS](https://de.wikipedia.org/wiki/Automatic_Identification_System)
 : Automatic Identification System
 
+[aistream.io](https://aisstream.io/)
+: websocket that allows to stream maritime data [[aistream]]
+
 ## B
 
 ## C
