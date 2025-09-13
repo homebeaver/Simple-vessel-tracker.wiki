@@ -9,6 +9,8 @@
 : websocket that allows to stream maritime data [[aisstream]]
 
 ## B
+bow 
+: (Bug), siehe [[]]
 
 ## C
 
