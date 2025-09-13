@@ -4,5 +4,9 @@ AIS Message 5: Ship static and voyage related data beinhaltet unter anderem
 
 - `imoNumber` und andere [[Schiffskennung]]en
 - `type` : Type of ship and cargo 
+- Daten zur Schiffsgröße ShipStaticDataDimension `dimension`
 - Zieldaten `destination` und `eta` (ETA: Estimated time of arrival)
+
+### Schiffsgröße
+Die Schiffsgröße beinhaltet nicht nur  die Länge und Breite. Bei großen Schiffe beeinflusst die Dimension die Positionsangabe. Daher hat jedes Schiff seinen GPS-Referenzpunkt. To-Do ...
 
