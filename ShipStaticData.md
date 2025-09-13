@@ -8,5 +8,8 @@ AIS Message 5: Ship static and voyage related data beinhaltet unter anderem
 - Zieldaten `destination` und `eta` (ETA: Estimated time of arrival)
 
 ### Schiffsgröße
-Die Schiffsgröße beinhaltet nicht nur  die Länge und Breite. Bei großen Schiffe beeinflusst die Dimension die Positionsangabe. Daher hat jedes Schiff seinen GPS-Referenzpunkt. To-Do ...
+Die Schiffsgröße beinhaltet nicht nur  die Länge und Breite. Bei großen Schiffe beeinflusst die Dimension die Positionsangabe. Daher hat jedes Schiff einen GPS-Referenzpunkt und die Dimension wird mit vier Größen zum Referenzpunkt angegebenen 
+- A: Distance from bow (Bug)
+- B: 
+
 
