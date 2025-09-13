@@ -63,6 +63,9 @@ OSSRH
 
 ## P
 
+port 
+: (Backbord), siehe [[ShipStaticData]]
+
 ## Q
 
 ## R
@@ -74,6 +77,12 @@ Renderer
 
 SAM
 : [Single Abstract Method interface](https://www.torsten-horn.de/techdocs/java-lambdas.htm#SAM), Beispiel `StringValue`
+
+starboard 
+: (Steuerbord), siehe [[ShipStaticData]]
+
+stern 
+: (Heck), siehe [[ShipStaticData]]
 
 SVG
 : [Scalable Vector Graphics](https://de.wikipedia.org/wiki/Scalable_Vector_Graphics), XML-Beschreibung von Vektorgrafiken
