@@ -40,8 +40,8 @@ GPX
 
 ## J
 
-JSON
-: To-Do
+[JSON](https://de.wikipedia.org/wiki/JSON)
+: JavaScript Object Notation
 
 ## K
 
