@@ -15,6 +15,9 @@ bow
 
 ## C
 
+COG
+: Course Over Ground im [[PositionReport]]
+
 ## D
 
 ## E
@@ -79,7 +82,7 @@ SAM
 : [Single Abstract Method interface](https://www.torsten-horn.de/techdocs/java-lambdas.htm#SAM), Beispiel `StringValue`
 
 SOG
-: Speed Over Ground in Knoten im [[P]]
+: Speed Over Ground in Knoten im [[PositionReport]]
 
 starboard 
 : (Steuerbord), siehe [[ShipStaticData]]
