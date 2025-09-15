@@ -3,4 +3,6 @@
 Besteht aus AIS Nachrichten (mit Positionsdaten), die ein Schiff sendet.
 
 ### Visualisierung 
-Bei der Visualisierung wird die aktuelle Schiffsposition gezeigt. Die Spur wird ist normalerweise ausgeblendet.
+Bei der Visualisierung wird die aktuelle Schiffsposition gezeigt. Die Spur wird nur optional eingeblendet.
+
+[[image/Schiffsspur.png]]

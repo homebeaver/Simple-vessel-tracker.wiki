@@ -27,9 +27,9 @@ Damit kann mit den aisstream Nachrichten 1 2 3 und 5 ein Schiff visualisiert wer
 
 Beispiel 
 
-Bild
+[[image/Schiffsspur.png]]
 
-Wir bekommen drei Nachrichten von einem Schiff mit der eindeutigen MMSI
+Wir bekommen drei Nachrichten von einem Schiff mit der eindeutigen MMSI-[[Schiffskennung]]
 - PositionReport
 - ShipStaticData
 - PositionReport
