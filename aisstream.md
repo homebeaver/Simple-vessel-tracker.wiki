@@ -34,4 +34,4 @@ Wir bekommen drei Nachrichten von einem Schiff mit der eindeutigen MMSI
 - ShipStaticData
 - PositionReport
 
-Jede Nachricht enthält die Position (Wegpunkte), die eine verbundene Spur ergeben. Die letzte Nachricht wird als Schiff visualisiert. Der Pfeil zeigt den Kurs, aus ShipStaticData.type ergibt sich die Farbe.
+Jede Nachricht enthält die Position (Wegpunkte), die eine verbundene Spur ergeben. Die letzte Nachricht wird als Schiff visualisiert. Der Pfeil zeigt den Kurs `PositionReport.cog`, aus `ShipStaticData.type` ergibt sich die Farbe.
