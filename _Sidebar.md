@@ -27,8 +27,7 @@ EDT
 
 ## F
 
-[feathericons]
-(https://feathericons.com/)
+[feathericons](https://feathericons.com/)
 : svg Icons zum [[Visualisieren]] 
 
 ## G
