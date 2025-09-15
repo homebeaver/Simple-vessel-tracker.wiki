@@ -1,2 +1,2 @@
 ## Visualisieren
-Zuerst wird eine Karte benötigt. Diese liefert swingx
+Zuerst wird eine Karte benötigt. Diese liefert SwingX.
