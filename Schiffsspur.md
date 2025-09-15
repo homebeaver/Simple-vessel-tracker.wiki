@@ -7,5 +7,5 @@ Bei der Visualisierung wird die aktuelle Schiffsposition gezeigt. Die Spur wird 
 
 Oeresund im vesselfinder | Schiffsspur
 ------------------------ |---------------------------- 
-[[images/Oeresund.png]]  | [[images/Schiffsspur.png]]
+[[images/Oeresund.png|height=100px]] | [[images/Schiffsspur.png|height=100px]]
 
