@@ -5,8 +5,8 @@ Besteht aus AIS Nachrichten (mit Positionsdaten), die ein Schiff sendet.
 ### Visualisierung 
 Bei der Visualisierung wird die aktuelle Schiffsposition gezeigt. Die Spur wird nur optional eingeblendet.
 
-![](wiki/images/KreuzfahrtSpur.jpg)
+![](wiki/images/Shiffsspur.png)
 
-![[images/Schiffsspur.png]]
+![[images/Oeresund.png]]
 
-[[images/KreuzfahrtSpur.png]]
+[[images/Shiffsspur.png]]
