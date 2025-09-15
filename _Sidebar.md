@@ -27,6 +27,10 @@ EDT
 
 ## F
 
+[feathericons]
+(https://feathericons.com/)
+: svg Icons zum [[Visualisieren]] 
+
 ## G
 [GMDSS](https://de.wikipedia.org/wiki/GMDSS)
 : Global Maritime Distress and Safety System
