@@ -15,3 +15,9 @@ aistream bereitet die AIS Nachrichten auf und liefert sie im JSON-Format. Jede a
 - MetaData
 - MessageType
 - Message
+
+#### MetaData
+Metadaten beinhalten von aisstream.io aufbereitete Informationen mit
+- Zeitstempel 
+- MMSI und `shipName`, siehe [[]] und
+- position
