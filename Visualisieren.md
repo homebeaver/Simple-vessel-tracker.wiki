@@ -29,7 +29,9 @@ Beispiel
 -->
 Wir bekommen drei Nachrichten von einem Schiff mit der eindeutigen MMSI-[[Schiffskennung]]
 - PositionReport
-- ShipStaticData
-- PositionReport
+- [[ShipStaticData]] : Tanker
+- [[PositionReport]] : Kurs N
 
 Die letzte Nachricht enthält die aktuelle Position.
+
+- Ergebnis : ![Tanker](https://github.com/homebeaver/Simple-vessel-tracker/blob/main/src/main/resources/svg/navigation-red.svg)
