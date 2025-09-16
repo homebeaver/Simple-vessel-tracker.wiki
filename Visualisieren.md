@@ -21,4 +21,15 @@ public enum ShipTypeColor {
 ...
 ```
 
-### xxx
+### Position auf Kare
+
+Beispiel 
+<!--
+[[images/Schiffsspur.png]]
+-->
+Wir bekommen drei Nachrichten von einem Schiff mit der eindeutigen MMSI-[[Schiffskennung]]
+- PositionReport
+- ShipStaticData
+- PositionReport
+
+Die letzte Nachricht enthält die aktuelle Position.
