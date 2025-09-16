@@ -21,7 +21,7 @@ public enum ShipTypeColor {
 ...
 ```
 
-### Position auf Kare
+### Position auf Karte
 
 Beispiel 
 <!--
