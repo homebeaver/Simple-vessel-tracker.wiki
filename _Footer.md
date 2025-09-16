@@ -1,1 +1,1 @@
-[[Home]] [[#A]]
+[[Home]] [[_Sidebar#A]]
