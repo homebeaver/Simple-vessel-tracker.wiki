@@ -14,4 +14,9 @@ Die Schiffsgröße beinhaltet nicht nur  die Länge und Breite. Bei großen Schi
 - C: Distance from port (Backbord)
 - D: Distance from starboard (Steuerbord)
 
+### Schiffstypen
+
+Es gibt viele Typen, Tanker, Kreuzfahrtschiffe, Fischkutter, ...
+
+Beim [[Visualisiere]] wird das Schiffsicon je nach `type` gefärbt.
 
