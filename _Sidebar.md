@@ -97,10 +97,10 @@ SVG
 : [Scalable Vector Graphics](https://de.wikipedia.org/wiki/Scalable_Vector_Graphics), XML-Beschreibung von Vektorgrafiken
 
 SwingSet3
-: github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[SwingSet3-demos|de-Demos]] 
+: github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [SwingSet3-demos](https://github.com/homebeaver/SwingSet3-demos)
 
 SwingX
-: package `org.jdesktop.swingx` [[SwingX]]
+: package `org.jdesktop.swingx` [SwingX](https://github.com/homebeaver/SwingSet3/)
 
 Synth
 : Seit Java 1.5 gibt es das Synth-Look-and-Feel, dessen Erscheinungsbild in einer XML-Datei beschrieben wird, s. [[Nimbus]]
