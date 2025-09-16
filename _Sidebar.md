@@ -20,6 +20,9 @@ COG
 
 ## D
 
+DMA
+: Danish Maritime Authority
+
 ## E
 
 EDT
