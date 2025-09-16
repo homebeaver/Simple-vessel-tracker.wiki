@@ -5,7 +5,9 @@ Java vessel tracker using aistream.io, a free web-socket api for AIS maritime da
 DE-Doku:
 # [[aisstream]]
 ## [[ShipStaticData]]
+### [[Schiffskennung]]
 ## [[PositionReport]]
+### [[Schiffsspur]]
 # [[Visualisieren]]
 
 
