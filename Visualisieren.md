@@ -2,12 +2,22 @@
 Zuerst wird eine Karte benötigt. Diese liefert [SwingX, aka SwingSet3](https://github.com/homebeaver/SwingSet3/).
 
 ### Icons
-- aus feather icons generiert
-
-- ![Schiff](https://github.com/homebeaver/Simple-vessel-tracker/blob/main/src/main/resources/svg/navigation-2.svg) Schiff mit Kurs nach Norden 
+- aus feather Icons generiert
+- die Icons lassen sich drehen und einfärben
+- ![Schiff](https://github.com/homebeaver/Simple-vessel-tracker/blob/main/src/main/resources/svg/navigation-2.svg) : Schiff mit Kurs nach Norden 
+- ![moored](https://github.com/homebeaver/Simple-vessel-tracker/blob/main/src/main/resources/svg/circle-blue.svg) : Passagierschiff ohne bekannten Kurs
 
 ### Schiffe
 
-Beim Visualisieren wird das Schiffsicon je nach type gefärbt.
+Beim Visualisieren wird das Schiffsicon je nach `type` gefärbt. Die Farbe ist nicht normiert. Die DMA liefert einen Vorschlag, den ich übernehme:
 
-###
+```java
+public enum ShipTypeColor {
+    /**
+     * Blue ship type color.
+     */
+    BLUE(ShipType.PASSENGER),
+...
+```
+
+### xxx
