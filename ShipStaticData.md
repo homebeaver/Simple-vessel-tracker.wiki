@@ -18,7 +18,7 @@ Die Schiffsgröße beinhaltet nicht nur  die Länge und Breite. Bei großen Schi
 
 Es gibt viele Typen, Tanker, Kreuzfahrtschiffe, Fischkutter, ...
 
-[[images/Kreuzfahrtschiff.png]]
+[[images/KreuzfahrtSpur.jpg]]
 
 Beim [[Visualisieren]] wird das Schiffsicon je nach `type` gefärbt.
 
