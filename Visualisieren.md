@@ -17,6 +17,7 @@ public enum ShipTypeColor {
      * Blue ship type color.
      */
     BLUE(ShipType.PASSENGER),
+    RED(ShipType.TANKER), 
 ...
 ```
 
