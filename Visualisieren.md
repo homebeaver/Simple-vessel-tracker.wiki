@@ -9,7 +9,7 @@ Zuerst wird eine Karte benötigt. Diese liefert [SwingX, aka SwingSet3](https://
 
 ### Schiffe
 
-Beim Visualisieren wird das Schiffsicon je nach `type` gefärbt. Die Farbe ist nicht normiert. Die DMA liefert einen Vorschlag, den ich übernehme:
+Beim Visualisieren wird das Schiffsicon je nach `ShipStaticData.type` gefärbt. Die Farbe ist nicht normiert. Die DMA liefert einen Vorschlag, den ich übernehme:
 
 ```java
 public enum ShipTypeColor {
