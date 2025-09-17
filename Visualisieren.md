@@ -35,3 +35,10 @@ Wir bekommen drei Nachrichten von einem Schiff mit der eindeutigen MMSI-[[Schiff
 Die letzte Nachricht enthält die aktuelle Position.
 
 - Ergebnis : ![Tanker](https://github.com/homebeaver/Simple-vessel-tracker/blob/main/src/main/resources/svg/navigation-red.svg)
+
+Anderes Beispiel mit Screenshot:
+
+- im Øresund fährt ein Schiff nach Süden, vom Tanker (rot) haben wir noch keinen PositionReport empfangen. 
+Im  Hafen von Landskrona liegen mehrere Schiffe:
+
+[[images/Bsp-Landskrona.PNG]]
