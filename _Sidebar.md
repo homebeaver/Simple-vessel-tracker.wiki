@@ -87,7 +87,7 @@ Renderer
 SAM
 : [Single Abstract Method interface](https://www.torsten-horn.de/techdocs/java-lambdas.htm#SAM), Beispiel `StringValue`
 
-SOG
+[SOG](https://de.wikipedia.org/wiki/Geschwindigkeit_%C3%BCber_Grund)
 : Speed Over Ground in Knoten im [[PositionReport]]
 
 starboard 
