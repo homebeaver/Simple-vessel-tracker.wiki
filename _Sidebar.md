@@ -110,6 +110,9 @@ Synth
 
 ## T
 
+Transceiver
+: Gerät zur funkgestützten Datenübertragung (AIS) auf Schiffen
+
 ## U
 
 UI
