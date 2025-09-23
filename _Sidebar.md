@@ -90,6 +90,9 @@ SAM
 [SOG](https://de.wikipedia.org/wiki/Geschwindigkeit_%C3%BCber_Grund)
 : Speed Over Ground in Knoten im [[PositionReport]]
 
+[SOLAS](https://de.wikipedia.org/wiki/International_Convention_for_the_Safety_of_Life_at_Sea)
+: (Safety of Life at Sea) Schiffssicherheitsvertrag
+
 starboard 
 : (Steuerbord), siehe [[ShipStaticData]]
 
