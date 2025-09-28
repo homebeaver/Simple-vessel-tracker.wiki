@@ -23,7 +23,7 @@ Damit kann man die Ausmaße bis 1022m (Länge) mal 126m (Breite) positionsgetreu
 
 ### Schiffstypen
 
-Es gibt viele Typen, Tanker, Kreuzfahrtschiffe, Fischkutter, ... `type` 51 steht für SAR (Search And Rescue)
+Es gibt viele Typen, Tanker, Fischkutter, Kreuzfahrtschiffe, ... `type` 31 steht für Schlepper, 51 für SAR (Search And Rescue) Schiffe.
 
 [[images/KreuzfahrtSpur.jpg]]
 
