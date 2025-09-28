@@ -3,7 +3,7 @@
 AIS Message 5 "Ship static and voyage related data" beinhaltet unter anderem 
 
 - `imoNumber` und andere [[Schiffskennung]]en
-- `type` : Type of ship [[#schiffstypen]] and cargo 
+- `type` : Type of ship [[ShipStaticData#schiffstypen]] and cargo 
 - Daten zur Schiffsgröße ShipStaticDataDimension `dimension`
 - Zieldaten `destination` und `eta` (ETA: Estimated time of arrival)
 
