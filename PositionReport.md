@@ -1,7 +1,7 @@
 ## PositionReport
 
 
-AIS Message 1 und 2 beinhaltet unter anderem
+AIS Message 1 bis 3 beinhaltet unter anderem
 
 - die momentane Positionen 
 - Navigational status `navStatus` ob das Schiff unterwegs ist (0 = under way using engine) oder nicht (1 = at anchor), (5 = moored/festgemacht), ...
