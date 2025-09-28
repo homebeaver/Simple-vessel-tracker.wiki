@@ -88,7 +88,7 @@ SAM
 : [Single Abstract Method interface](https://www.torsten-horn.de/techdocs/java-lambdas.htm#SAM), Beispiel `StringValue`
 
 SAR
-: Search And Rescue, Schiffstyp 51, siehe [[ShipStaticData]]
+: Search And Rescue, [[Schiffstyp 51|ShipStaticData#schiffstypen]]
 
 [SOG](https://de.wikipedia.org/wiki/Geschwindigkeit_%C3%BCber_Grund)
 : Speed Over Ground in Knoten im [[PositionReport]]
