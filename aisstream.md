@@ -23,7 +23,7 @@ Metadaten beinhalten von aisstream.io aufbereitete Informationen mit
 - `position`
 
 #### Visualisierung 
-Damit kann mit den aisstream Nachrichten 1 2 3 und 5 ein Schiff visualisiert werden. Je mehr Nachrichten empfangen werden, desto besser ist die [Visualisierung|Visualisieren].
+Damit kann mit den aisstream Nachrichten 1 2 3 und 5 ein Schiff visualisiert werden. Je mehr Nachrichten empfangen werden, desto besser ist die [[Visualisierung|Visualisieren]].
 
 Beispiel 
 
