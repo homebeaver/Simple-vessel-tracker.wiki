@@ -26,7 +26,7 @@ DMA
 ## E
 
 EDT
-: [Event Dispatch Thread](https://en.wikipedia.org/wiki/Event_dispatching_thread)
+: [Event Dispatch Thread](https://en.wikipedia.org/wiki/Event_dispatching_thread)-Problem blockiert die UI, siehe SwingWorker
 
 ## F
 
@@ -107,6 +107,9 @@ SVG
 
 SwingSet3
 : github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [SwingSet3-demos](https://github.com/homebeaver/SwingSet3-demos)
+
+SwingWorker
+: [Java Lösung](https://en.wikipedia.org/wiki/SwingWorker) für das EDT-Problem
 
 SwingX
 : package `org.jdesktop.swingx` [SwingX](https://github.com/homebeaver/SwingSet3/)
