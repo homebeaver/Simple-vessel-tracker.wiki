@@ -26,7 +26,7 @@ DMA
 ## E
 
 EDT
-: [Event Dispatch Thread](https://en.wikipedia.org/wiki/Event_dispatching_thread)-Problem blockiert die UI, siehe SwingWorker
+: [Event Dispatch Thread](https://en.wikipedia.org/wiki/Event_dispatching_thread)-Problem blockiert die UI, siehe [[SwingWorker]]
 
 ## F
 
