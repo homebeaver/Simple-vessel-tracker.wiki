@@ -6,4 +6,4 @@ Das Event-Dispatching-Thread Problem ist das Blockieren der GUI, wenn eine aufwe
 ## Swing Worker
 Der separate `SwingWorker` Thread wird in einem Event-Listener gestartet, der im EDT ausgeführt wird. So wird der Event-Dispatching-Thread nicht blockiert.
 
-Eine Beschreibung in ...
+Ein Beispiel [SwingWorker mit Callback](https://www.torsten-horn.de/techdocs/java-swing.htm) stammt von Torsten Horn.
