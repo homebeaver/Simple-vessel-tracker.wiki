@@ -1,4 +1,4 @@
-<!--- ## SwingX --->
+<!--- ## Schiffskennung --->
 
 ## Schiffskennung
 
