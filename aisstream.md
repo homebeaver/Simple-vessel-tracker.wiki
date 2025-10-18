@@ -23,7 +23,7 @@ Metadaten beinhalten von aisstream.io aufbereitete Informationen mit
 - `position`
 
 #### Visualisierung 
-Damit kann mit den aisstream Nachrichten 1 2 3 und 5 ein Schiff visualisiert werden. Je mehr Nachrichten empfangen werden, desto besser ist die [[Visualisierung|Visualisieren]].
+Aus den Informationen der aisstream Nachrichten 1, 2, 3 und 5 kann ein Schiff auf einer Karte visualisiert werden. Je mehr Nachrichten empfangen werden, desto besser ist die [[Visualisierung|Visualisieren]].
 
 Beispiel 
 
@@ -34,4 +34,4 @@ Wir bekommen drei Nachrichten von einem Schiff mit der eindeutigen MMSI-[[Schiff
 - ShipStaticData
 - PositionReport
 
-Jede Nachricht enthält die Position (Wegpunkte), die eine verbundene Spur ergeben. Die letzte Nachricht wird als Schiff visualisiert. Der Pfeil zeigt den Kurs `PositionReport.cog`, aus `ShipStaticData.type` ergibt sich die Farbe.
+Jede Nachricht enthält die Position (Wegpunkte), die eine verbundene Spur ergeben. Die letzte Nachricht wird als Schiff visualisiert. Der Pfeil zeigt den Kurs `PositionReport.cog`, aus `ShipStaticData.type` ergibt sich die Farbe. Die Schiffsgröße bestimmt die Größe des Icons.
