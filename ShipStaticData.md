@@ -19,7 +19,7 @@ Daher hat jedes Schiff einen GPS-Referenzpunkt und die Dimension wird mit vier G
 
 [[images/DimensionsOfShip.PNG]]
 
-Damit kann man die Ausmaße bis 1022m (Länge) mal 126m (Breite) positionsgetreu darstellen. Das größte Schiff derzeit, die [Prelude](https://de.wikipedia.org/wiki/Prelude_%28Schiff%29), hat die Ausmaße 449x74.
+Damit kann man die Ausmaße bis 1022m (Länge) mal 126m (Breite) positionsgetreu darstellen. Das weltweit größte Schiff derzeit, die [Prelude](https://de.wikipedia.org/wiki/Prelude_%28Schiff%29), hat die Ausmaße 449x74.
 
 ### Schiffstypen
 
