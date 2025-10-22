@@ -72,6 +72,9 @@ OSSRH
 
 ## P
 
+Painter 
+: [[Visualisieren#Painter]]
+
 port 
 : (Backbord), siehe [[ShipStaticData]]
 
