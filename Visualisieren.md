@@ -45,4 +45,35 @@ Im  Hafen von Landskrona liegen mehrere Schiffe:
 
 ### Painter
 
-Die Schnittstelle `javax.swing.Painter<T>` dient zum Zeichnen (Painting) von visuellen Elementen, beispielsweise Schiffsicons.
+Die Schnittstelle `javax.swing.Painter<T>` dient zum Zeichnen (Painting) von visuellen Elementen, beispielsweise Schiffsicons. Für die Schnittstelle ist eine Methode zu implementieren. Im JXMapViewer wird zum Zeichnen von verschiedenen Elementen auf der Karte ein `overlay Painter` benutzt. Mit einem `CompoundPainter` können Schiffe und andere Icons, eine kleine Karte und ein Auswahlbereich gezeichnet werden.
+
+```java
+public interface Painter<T> {
+    /**
+     * @param g The Graphics2D to render to. This must not be null.
+     * @param object an optional configuration parameter. This may be null.
+     * @param width width of the area to paint.
+     * @param height height of the area to paint.
+     */
+    public void paint(Graphics2D g, T object, int width, int height);
+...
+public class JXMapViewer ...
+    /**
+     * The overlay to delegate to for painting the "foreground" of the map component. This would include painting
+     * waypoints, day/night, etc. Also receives mouse events.
+     */
+    private Painter<? super JXMapViewer> overlay;
+...
+    /**
+     * Sets the map overlay. This is a {@code Painter<JXMapViewer>} which will paint on top of the map. 
+     * It can be used to draw waypoints, lines, or static overlays like text messages.
+     * @param overlay the map overlay to use
+     */
+    public void setOverlayPainter(Painter<? super JXMapViewer> overlay) ...
+
+// in Vessel tracker:
+    CompoundPainter<JXMapViewer> overlayPainter = new CompoundPainter<JXMapViewer>();
+    mapKit.setOverlayPainter(overlayPainter);
+
+```
+
