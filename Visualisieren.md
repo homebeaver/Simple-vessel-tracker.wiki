@@ -85,7 +85,7 @@ public class JXMapViewer ...
 4. ein miniMap Painter zeichnet eine kleine Übersichtskarte
 5. nicht abgebildet: Painter für Schiffsspur und Crosshair 
 
-Auch der Zoomregeler wird durch einen Painter gezeichnet.
+Auch der UI-Zoomregeler wird durch einen Painter gezeichnet.
 
 ```java
 private WaypointPainter<Waypoint> addressLocationPainter = new WaypointPainter<Waypoint>() { ...
