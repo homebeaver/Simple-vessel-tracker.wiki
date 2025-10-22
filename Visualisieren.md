@@ -45,7 +45,7 @@ Im  Hafen von Landskrona liegen mehrere Schiffe:
 
 ### Painter
 
-Die Schnittstelle `javax.swing.Painter<T>` dient zum Zeichnen (Painting) von visuellen Elementen, beispielsweise Schiffsicons. Für die Schnittstelle ist eine Methode zu implementieren. Im JXMapViewer wird zum Zeichnen von verschiedenen Elementen auf der Karte ein `overlay Painter` benutzt. Mit einem `CompoundPainter` können Schiffe und andere Icons, die Schiffsspur eine kleine Karte und ein Auswahlbereich gezeichnet werden. Für jeden Zweck wird ein separater Painter implementiert.
+Die swing Schnittstelle `javax.swing.Painter<T>` dient zum Zeichnen (Painting) von visuellen Elementen, beispielsweise Schiffsicons. Für die Schnittstelle ist eine Methode zu implementieren. Im JXMapViewer wird zum Zeichnen von verschiedenen Elementen auf der Karte ein `overlay Painter` benutzt. Mit einem `CompoundPainter` können Schiffe und andere Icons, die Schiffsspur eine kleine Karte und ein Auswahlbereich gezeichnet werden. Für jeden Zweck wird ein separater Painter implementiert.
 
 ```java
 public interface Painter<T> {
@@ -79,9 +79,10 @@ public class JXMapViewer ...
 
 [[images/Painter.png]]
 
-- ein addressLocationPainter markiert eine Position auf Land z.B. die Stadt København.
-- ein selectionPainter markiert einen Berech auf der Karte
-- ... ToDo
+1. ein `addressLocationPainter` markiert eine Position auf Land z.B. die Stadt København.
+2. ein Schiffspointer visualisiert ein Schiff wie oben beschrieben 
+3. ein `selectionPainter` markiert einen Berech auf der Karte
+4. ... ToDo
 
     private WaypointPainter<Waypoint> addressLocationPainter = new WaypointPainter<Waypoint>() {
 
