@@ -80,15 +80,17 @@ public class JXMapViewer ...
 [[images/Painter.png]]
 
 1. ein `addressLocationPainter` markiert eine Position auf Land z.B. die Stadt København.
-2. ein Schiffspointer visualisiert ein Schiff wie oben beschrieben 
-3. ein `selectionPainter` markiert einen Berech auf der Karte
-4. ... ToDo
+2. ein Schiffspainter visualisiert ein Schiff wie oben beschrieben 
+3. ein `selectionPainter` markiert einen Bereich auf der Karte
+4. ein miniMap Painter zeichnet eine kleine Übersichtskarte
 
-    private WaypointPainter<Waypoint> addressLocationPainter = new WaypointPainter<Waypoint>() {
+Auch der Zoomer wird durch einen Painter gezeichnet.
+
+```java
+    private WaypointPainter<Waypoint> addressLocationPainter = new WaypointPainter<Waypoint>() { ...
 
 /**
  * Paints a selection rectangle
- * @author Martin Steiger
  */
-public class SelectionPainter<T> implements Painter<T> {
-
+public class SelectionPainter<T> implements Painter<T> { ...
+```
