@@ -79,7 +79,7 @@ public class JXMapViewer ...
 
 [[images/Painter.png]]
 
-1. ein `addressLocationPainter` markiert eine Position auf Land z.B. die Stadt København.
+1. ein `addressLocationPainter` markiert eine Position an Land z.B. die Stadt København.
 2. ein Schiffspainter visualisiert ein Schiff wie oben beschrieben 
 3. ein `selectionPainter` markiert einen Bereich auf der Karte
 4. ein miniMap Painter zeichnet eine kleine Übersichtskarte
