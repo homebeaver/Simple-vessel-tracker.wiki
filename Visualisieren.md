@@ -83,7 +83,7 @@ public class JXMapViewer ...
 2. ein Schiffspainter visualisiert ein Schiff wie oben beschrieben 
 3. ein `selectionPainter` markiert einen Bereich auf der Karte
 4. ein miniMap Painter zeichnet eine kleine Übersichtskarte
-5. nicht abgebildet: Painter für Schiffsspur und Kimme???
+5. nicht abgebildet: Painter für Schiffsspur und Crosshair 
 
 Auch der Zoomregeler wird durch einen Painter gezeichnet.
 
