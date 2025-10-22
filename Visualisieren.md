@@ -44,3 +44,5 @@ Im  Hafen von Landskrona liegen mehrere Schiffe:
 [[images/Bsp-Landskrona.PNG]]
 
 ### Painter
+
+Die Schnittstelle `javax.swing.Painter<T>` dient zum Zeichnen (Painting) von visuellen Elementen, beispielsweise Schiffsicons.
