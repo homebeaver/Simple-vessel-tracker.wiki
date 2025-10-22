@@ -1,5 +1,5 @@
 ## Visualisieren
-Zuerst wird eine Karte benötigt. Diese liefert [SwingX, aka SwingSet3](https://github.com/homebeaver/SwingSet3/).
+Zuerst wird eine Karte benötigt. Diese liefert [swingx-mapviewer, aka SwingSet3](https://github.com/homebeaver/SwingSet3/).
 
 ### Icons
 - aus feather Icons generiert
