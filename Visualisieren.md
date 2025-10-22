@@ -42,3 +42,5 @@ Beispiel mit Karte:
 Im  Hafen von Landskrona liegen mehrere Schiffe:
 
 [[images/Bsp-Landskrona.PNG]]
+
+### Painter
