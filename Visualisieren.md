@@ -77,3 +77,15 @@ public class JXMapViewer ...
 
 ```
 
+- ein addressLocationPainter markiert eine Position auf Land z.B. die Stadt København.
+- ein selectionPainter markiert einen Berech auf der Karte
+- ... ToDo
+
+    private WaypointPainter<Waypoint> addressLocationPainter = new WaypointPainter<Waypoint>() {
+
+/**
+ * Paints a selection rectangle
+ * @author Martin Steiger
+ */
+public class SelectionPainter<T> implements Painter<T> {
+
