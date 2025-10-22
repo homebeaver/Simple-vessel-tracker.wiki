@@ -77,6 +77,8 @@ public class JXMapViewer ...
 
 ```
 
+[[images/Painter.png]]
+
 - ein addressLocationPainter markiert eine Position auf Land z.B. die Stadt København.
 - ein selectionPainter markiert einen Berech auf der Karte
 - ... ToDo
