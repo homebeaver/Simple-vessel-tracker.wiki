@@ -1,8 +1,8 @@
 ## Visualisieren
-Zuerst wird eine Karte benötigt. Diese liefert [swingx-mapviewer, aka SwingSet3](https://github.com/homebeaver/SwingSet3/). Wir wählen die gewünschte [[Region]] und gehen auf Empfang.
+Zuerst wird eine Karte benötigt. Diese liefert [swingx-mapviewer, aka SwingSet3](https://github.com/homebeaver/SwingSet3/). Wir wählen die gewünschte [[Region]] und gehen auf Empfang. Nach und nach erscheinen die Schiffe.
 
 ### Icons
-- aus feather Icons generiert
+- aus [[feather Icons|_sidebar#F]] generiert
 - die Icons lassen sich drehen und einfärben
 - ![Schiff](https://github.com/homebeaver/Simple-vessel-tracker/blob/main/src/main/resources/svg/navigation-2.svg) : Schiff mit Kurs nach Norden 
 - ![moored](https://github.com/homebeaver/Simple-vessel-tracker/blob/main/src/main/resources/svg/circle-blue.svg) : Passagierschiff ohne bekannten Kurs
