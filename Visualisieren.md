@@ -1,5 +1,5 @@
 ## Visualisieren
-Zuerst wird eine Karte benötigt. Diese liefert [swingx-mapviewer, aka SwingSet3](https://github.com/homebeaver/SwingSet3/). Wir wählen die gewünschte [[Region]] und starten die Beobachtung.
+Zuerst wird eine Karte benötigt. Diese liefert [swingx-mapviewer, aka SwingSet3](https://github.com/homebeaver/SwingSet3/). Wir wählen die gewünschte [[Region]] und gehen auf Empfang.
 
 ### Icons
 - aus feather Icons generiert
