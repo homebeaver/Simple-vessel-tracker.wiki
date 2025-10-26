@@ -7,5 +7,5 @@ Beim [[Visualisieren]] wird die aktuelle Schiffsposition gezeigt. Die Spur wird 
 
 Schiffe im vesselfinder | Schiffsspur
 ------------------------ |---------------------------- 
-[[images/Oeresund.png]]  | [[images/Schiffsspur.png]]  <!-- <br> [[images/KreuzfahrtSpur.jpg]] -->
+[[images/Oeresund.png]]  | [[images/Schiffsspur.png]]  <br> [[images/GEORGIOS_ALEXIOS.PNG]]
 
