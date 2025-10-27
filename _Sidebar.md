@@ -67,6 +67,9 @@ MMSI : [Maritime Mobile Service Identity](https://de.wikipedia.org/wiki/Maritime
 
 ## O
 
+OSM
+: [OpenStreetMap](https://de.wikipedia.org/wiki/OpenStreetMap) bzw. [OpenSeaMap](https://de.wikipedia.org/wiki/OpenSeaMap)
+
 OSSRH
 : Open Source Software Repository Hosting, zentrales öffentliches Repository für Artefakte: [[Central-OSSRH]]
 
