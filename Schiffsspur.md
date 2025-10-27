@@ -1,6 +1,6 @@
 ## Schiffsspur
 
-Besteht aus AIS Nachrichten (mit Positionsdaten), die ein Schiff sendet.
+Besteht aus [[AIS Nachrichten|aisstream#ais-nachrichten]] (mit Positionsdaten), die ein Schiff sendet.
 
 ### Visualisierung 
 Beim [[Visualisieren]] wird die aktuelle Schiffsposition gezeigt. Die Spur wird optional für ein ausgewähltes Schiff eingeblendet.
