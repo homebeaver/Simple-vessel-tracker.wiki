@@ -1,4 +1,6 @@
-Bei [[aisstream]] kann man maritime Funknachrichten aus der gesamten Welt streamen. Typischerweise sind bestimmte Regionen interessant, für die man die Nachrichten filtern kann
+## bounding Boxes
+
+Bei [[aisstream]] kann man maritime Funknachrichten aus der gesamten Welt streamen. Typischerweise sind bestimmte Regionen interessant, für die man die Nachrichten filtern kann (boundingBoxes)
 - der [Ärmelkanal](https://de.wikipedia.org/wiki/%C3%84rmelkanal) mit [Dover](https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Dover) und [Le Havre](https://de.wikipedia.org/wiki/Port_du_Havre)
 - Panama- und Suezkanal 
 - West- und Ostküste der USA 
