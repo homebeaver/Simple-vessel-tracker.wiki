@@ -11,7 +11,7 @@ Bei [[aisstream]] kann man maritime Funknachrichten aus der gesamten Welt stream
 - Straße von Singapur 
 - Mittelmeer 
 - die Ostsee, wo sich ständig ca. zwei Tausend Schiffe bewegen 
-- Øresund zwischen Dänemark und Schweden (die voreingestellte Region) mit ca. 100 Schiffen
+- Øresund zwischen Dänemark und Schweden (die voreingestellte Region) mit ca. 3000 Schiffen
 
 Es ist nicht notwendig Nachrichten aus Asien und Amerika zu empfangen, wenn der Øresund visualisiert wird.
 
