@@ -17,7 +17,7 @@ Es ist nicht notwendig Nachrichten aus Asien und Amerika zu empfangen, wenn der 
 
 ### Kartenausschnitt 
 
-Der dargestellte Kartenausschnitt sollte innerhalb der bounding Boxe
+Der dargestellte Kartenausschnitt sollte innerhalb der bounding Box
 liegen.
 
 ### Zoom
