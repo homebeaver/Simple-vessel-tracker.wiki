@@ -2,6 +2,8 @@
 
 Zuerst wird eine Karte benötigt. Diese liefert OSM via [swingx-mapviewer, aka SwingSet3](https://github.com/homebeaver/SwingSet3/). OpenSeaMap erweitert die OpenStreet-Karten um Wasserstrassen und Seezeichen. In den Häfen werden Hafenanlagen dargestellt (Pier, Stege, Anlegestellen, ... ).
 
+[[images/Genova.PNG]]
+
 [[images/OpenSeaMap.PNG]]
 
 Wir wählen die gewünschte [[Region]] und gehen auf Empfang. Nach und nach erscheinen die Schiffe, von denen wir [[Nachrichten|aisstream#ais-nachrichten]] empfangen.
