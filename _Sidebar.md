@@ -71,7 +71,7 @@ OSM
 : [OpenStreetMap](https://de.wikipedia.org/wiki/OpenStreetMap) bzw. [OpenSeaMap](https://de.wikipedia.org/wiki/OpenSeaMap)
 
 OSSRH
-: Open Source Software Repository Hosting, zentrales öffentliches Repository für Artefakte: [[Central-OSSRH]]
+: Open Source Software Repository Hosting, zentrales öffentliches Repository für Artefakte: [[Central-OSSRH]] wurde am 30 Juni 2025 abgeschaltet 
 
 ## P
 
