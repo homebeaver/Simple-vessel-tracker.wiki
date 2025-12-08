@@ -4,6 +4,8 @@ Zuerst wird eine Karte benötigt. Diese liefert OSM via [swingx-mapviewer, aka S
 
 [[images/Genova.PNG]]
 
+Hier ein Vergleich der OSM-Karte ohne und mit OpenSeaMap Overlay.
+
 [[images/OpenSeaMap.PNG]]
 
 Wir wählen die gewünschte [[Region]] und gehen auf Empfang. Nach und nach erscheinen die Schiffe, von denen wir [[Nachrichten|aisstream#ais-nachrichten]] empfangen.
